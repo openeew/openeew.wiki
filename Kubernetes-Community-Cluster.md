@@ -15,3 +15,7 @@ Both of these approaches are great, but at some point it's important to have a p
 We will create a deployment with multiple Docker containers (splitting the development monolith into separate services) deployed onto a multi-node cluster. This will be hosted by Grillo or IBM on the IBM Cloud using Red Hat OpenShift.
 
 Along with that deployment, we will provide the steps for replicating it for uses at communities or universities for local usage.
+
+- [ ] Create multi-node version of the Docker monolith to run locally on Kubernetes
+- [ ] Stand up community Kubernetes cluster on OpenShift or IKS and provide documentation on how to access
+- [ ] Provide documentation on how to replicate the system for private instance deployment
