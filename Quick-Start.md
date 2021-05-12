@@ -30,6 +30,9 @@ Once the flashing is done, after a few seconds your board will start to flash a 
 
 If you have problems with this method, you can also flash your board using PlatformIO.
 
+## Install your device
+Install your device to a wall following these [instructions](https://github.com/openeew/openeew/wiki/Installation).
+
 ## Provision with mobile app
 Now you have a device that is flashing dark blue, and waiting for a connection to a local network.
 
