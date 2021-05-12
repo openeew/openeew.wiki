@@ -1,4 +1,4 @@
-We recommend you flash your board following the method described in the [Quick Start](https://github.com/openeew/openeew/wiki/Quick-Start). However you can also install directly from source code using PlatformIO.
+We recommend you flash your board following the method described in the [Quick Start](https://github.com/openeew/openeew/wiki/Quick-Start). However you can also flash directly from source code using PlatformIO.
 
 ### Install PlatformIO
 Follow this guide to [install PlatformIO](https://docs.platformio.org/en/latest/integration/ide/vscode.html#installation) on your machine. PlaformIO offers several benefits to the Arduino IDE, particularly the ability to contain dependencies within a simple folder structure.
