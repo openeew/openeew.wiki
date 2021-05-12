@@ -36,7 +36,7 @@ Install your device to a wall following these [instructions](https://github.com/
 ## Provision with mobile app
 Now you have a device that is 
 1. Connected to a wall power socket
-2. Connected with ethernet or near a Wi-Fi router
+2. Close to a Wi-Fi router, and optionally connected by ethernet
 3. Flashing dark blue and waiting for a connection to a local network
 
 Install the OpenEEW Mobile app:
