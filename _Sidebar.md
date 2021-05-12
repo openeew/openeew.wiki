@@ -4,4 +4,4 @@ Getting Started
 
 
 Additional Resources
-- [[Install using PlaformIO]]
+- [[Install using PlatformIO]]
