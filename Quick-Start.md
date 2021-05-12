@@ -4,14 +4,14 @@ You can buy an OpenEEW sensor board from [PCBWay](#) or [build your own](https:/
 
 You should also print a [case](https://github.com/openeew/openeew/wiki/3d-Printed-Enclosure) to house your board. Alternatively you can buy directly from [here](https://grillo.io/product/openeew-node-case/).
 
+## Upload the firmware
 ### Prerequisites
 - Install [Python](https://www.python.org/downloads/)
 - Open a command line and run `pip install –upgrade esptool`
 - Go to the [release page](https://github.com/openeew/openeew-firmware/releases) and download the latest OpenEEW firmware
 - Unzip the firmware into a folder on your computer
 
-## Upload the firmware
-Now you are ready to install the OpenEEW firmware to your device.
+### Flash OpenEEW firmware to your device
 1. Connect your sensor to your computer via USB
 2. Navigate to the folder with the unzipped firmware and open a command line
 3. Run the following commands to reset the board and update the firmware using esptool:
