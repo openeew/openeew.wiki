@@ -34,9 +34,20 @@ If you have problems with this method, you can also flash your board using Platf
 Install your device to a wall following these [instructions](https://github.com/openeew/openeew/wiki/Installation).
 
 ## Provision with mobile app
-Now you have a device that is flashing dark blue, and waiting for a connection to a local network.
+Now you have a device that is 
+1. Connected to a wall power socket
+2. Connected with ethernet or near a Wi-Fi router
+3. Flashing dark blue and waiting for a connection to a local network
 
-You need to download the OpenEEW Mobile app:
+Install the OpenEEW Mobile app:
 - [Android](https://play.google.com/store/apps/details?id=com.openeew_provisioner&hl=en_NZ&gl=US)
 - iOS (coming soon)
+
+Connect your phone to a local 2.4Ghz Wi-Fi network (cannot be 5Ghz), and open the OpenEEW mobile app.
+
+Follow the on screen instructions to register your account and device. 
+
+Congratulations, you have connected your OpenEEW sensor to the global network!
+
+
 
