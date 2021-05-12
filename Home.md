@@ -17,7 +17,7 @@ OpenEEW brings together several key technologies:
 - Seismology algorithms to rapidly detect and characterize an earthquake
 - Dashboard for monitoring devices and earthquake events
 
-## OpenEEW website
+## OpenEEW dashboard
 You can access the public dashboard here:
 
 https://dashboard.openeew.com
