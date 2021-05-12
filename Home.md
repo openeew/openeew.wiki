@@ -23,9 +23,9 @@ You can access the public dashboard here:
 https://openeew.com
 
 You will be able to:
-- see the global network of OpenEEW sensors
-- see earthquakes detected by the community
-- manage your owned devices in the network
+- See the global network of OpenEEW sensors
+- See earthquakes detected by the community
+- Manage your owned devices in the network
 
 ## Community
 We use Slack as our main communication channel. Here we discuss issues arising from open source development of each component, as well as share news and ideas. You can join [here](https://join.slack.com/t/openeew/shared_invite/zt-cibhc0za-XKReMPobi2DsrPusORJZVQ).
