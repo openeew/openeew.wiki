@@ -1,11 +1,11 @@
-Getting Started
+Getting Started  🔧 
 - [[Home]]
 - [[Quick Start]]
 - [[Installation]]
 - [[Dashboard]]
 
 
-Additional Resources
+Additional Resources 📚
 - [[FAQ]]
 - [[Install using PlatformIO]]
 - [[3d Printed Enclosure]]
