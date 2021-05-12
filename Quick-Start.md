@@ -1,6 +1,8 @@
 This guide will show you how to upload code to your OpenEEW sensor board. 
 
-You can buy an OpenEEW sensor from [PCBWay](#) or build your own.
+You can buy an OpenEEW sensor board from [PCBWay](#) or [build your own](https://github.com/openeew/openeew-sensor/tree/master/pcb). 
+
+You should also print a [case](https://github.com/openeew/openeew/wiki/3d-Printed-Enclosure) to house your board. Alternatively you can buy directly from [here](https://grillo.io/product/openeew-node-case/).
 
 ## Pre-requisites
 - Install [Python](https://www.python.org/downloads/)
