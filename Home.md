@@ -20,7 +20,7 @@ OpenEEW brings together several key technologies:
 ## OpenEEW website
 You can access the public dashboard here:
 
-https://openeew.com
+https://dashboard.openeew.com
 
 You will be able to:
 - See the global network of OpenEEW sensors
