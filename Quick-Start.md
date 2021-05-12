@@ -4,7 +4,7 @@ You can buy an OpenEEW sensor board from [PCBWay](#) or [build your own](https:/
 
 You should also print a [case](https://github.com/openeew/openeew/wiki/3d-Printed-Enclosure) to house your board. Alternatively you can buy directly from [here](https://grillo.io/product/openeew-node-case/).
 
-### Pre-requisites
+### Prerequisites
 - Install [Python](https://www.python.org/downloads/)
 - Open a command line and run `pip install –upgrade esptool`
 - Go to the [release page](https://github.com/openeew/openeew-firmware/releases) and download the latest OpenEEW firmware
