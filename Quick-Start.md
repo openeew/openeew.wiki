@@ -4,7 +4,7 @@ You can buy an OpenEEW sensor board from [PCBWay](#) or [build your own](https:/
 
 You should also print a [case](https://github.com/openeew/openeew/wiki/3d-Printed-Enclosure) to house your board. Alternatively you can buy directly from [here](https://grillo.io/product/openeew-node-case/).
 
-## Pre-requisites
+### Pre-requisites
 - Install [Python](https://www.python.org/downloads/)
 - Open a command line and run `pip install –upgrade esptool`
 - Go to the [release page](https://github.com/openeew/openeew-firmware/releases) and download the latest OpenEEW firmware
@@ -29,4 +29,11 @@ If the script doesn't detect your board, try adding the correct port just after 
 Once the flashing is done, after a few seconds your board will start to flash a dark blue.
 
 If you have problems with this method, you can also flash your board using PlatformIO.
+
+## Provision with mobile app
+Now you have a device that is flashing dark blue, and waiting for a connection to a local network.
+
+You need to download the OpenEEW Mobile app:
+- [Android](https://play.google.com/store/apps/details?id=com.openeew_provisioner&hl=en_NZ&gl=US)
+- iOS (coming soon)
 
