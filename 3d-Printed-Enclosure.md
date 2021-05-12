@@ -16,6 +16,7 @@ Ideally you should use the base file provided and [M3 brass inserts](https://www
 To install the inserts you can use a soldering iron and gently heat them up whilst placed over each hole. Then push until they are totally embedded in the plastic.
 
 ### Case photos
+![Case](https://github.com/openeew/openeew/blob/master/images/openeew-node-3dprint.jpg)
 
 
 
