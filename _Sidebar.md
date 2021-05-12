@@ -7,3 +7,4 @@ Getting Started
 
 Additional Resources
 - [[Install using PlatformIO]]
+- [[3d Printed Enclosure]]
