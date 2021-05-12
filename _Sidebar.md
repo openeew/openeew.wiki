@@ -1,6 +1,7 @@
 Getting Started
 - [[Home]]
 - [[Quick Start]]
+- [[Installation]]
 - [[Dashboard]]
 
 
