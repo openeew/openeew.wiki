@@ -1,23 +1,23 @@
 OpenEEW is an open network of affordable seismic stations that send data to a detection system for earthquake early-warnings (EEWs). 
 
-![openeew diagram](https://github.com/openeew/openeew/blob/master/images/openeew-diagram5.jpg)
-
-## Earthquake Early-Warnings
+### Earthquake Early-Warnings
 Earthquake Early-Warning systems (EEWs) provide rapid detection of earthquakes and alerting of people and infrastructure at risk. The warnings can arrive seconds to minutes before strong shaking is felt, giving people sufficient time to protect themselves. 
 
 The alerts can also trigger automatic systems that stop elevators, prepare backup power, turn off gas pipes, and more. However only several EEWs exist in the world due to the very high cost of sensors, infrastructure, and technology development. 
 
-## OpenEEW
+### OpenEEW
 Traditional government-run EEWs have cost 10s millions of USD, but instead OpenEEW relies on modern and affordable off-the-shelf IoT and Cloud technologies. Since 2017 [Grillo has demonstrated](https://grillo.io/comparison-of-mexicos-earthquake-early-warning-systems/) that a cheaper IoT-based EEW can perform as well as an expensive traditional solution in Mexico.
 
-OpenEEW brings together several key technologies:
-- A sensor featuring the low-cost ESP32 microcontroller, low-noise ADXL355 accelerometer, and alarm LEDS/buzzer
+![OpenEEW diagram](https://github.com/openeew/openeew/blob/master/images/openeew-diagram5.jpg)
+
+OpenEEW brings together several technologies to achieve rapid and accurate alerts:
+- A low-cost seismometer featuring an ESP32 microcontroller, a high-performance ADXL355 accelerometer, and alarm LEDS/buzzer
 - Mobile app for provisioning the sensor
 - Kubernetes cluster that includes an MQTT broker with micro-services that subscribe and transform data
 - Seismology algorithms to rapidly detect and characterize an earthquake
 - Dashboard for monitoring devices and earthquake events
 
-## OpenEEW dashboard
+#### OpenEEW dashboard
 You can access the public dashboard here:
 
 https://dashboard.openeew.com
