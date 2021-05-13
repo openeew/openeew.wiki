@@ -1,6 +1,6 @@
 OpenEEW is an open network of affordable seismic stations that send data to a detection system for earthquake early-warnings (EEWs). 
 
-![openeew diagram](https://github.com/openeew/openeew/blob/master/images/openeew-diagram2.jpg)
+![openeew diagram](https://github.com/openeew/openeew/blob/master/images/openeew-diagram5.jpg)
 
 ## Earthquake Early-Warnings
 Earthquake Early-Warning systems (EEWs) provide rapid detection of earthquakes and alerting of people and infrastructure at risk. The warnings can arrive seconds to minutes before strong shaking is felt, giving people sufficient time to protect themselves. 
