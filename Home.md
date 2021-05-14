@@ -27,6 +27,9 @@ You will be able to:
 - See earthquakes detected by the community
 - Manage your owned devices in the network
 
+## Get Started
+If you have a sensor and are ready to connect to the OpenEEW network, start [here](https://github.com/openeew/openeew/wiki/Quick-Start).
+
 ## History
 
 This Linux Foundation project was founded by [Grillo](https://grillo.io), with support from USAID, IBM, AWS, and Arrow Electronics.
