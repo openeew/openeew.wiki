@@ -17,11 +17,11 @@ You should also print a [case](https://github.com/openeew/openeew/wiki/3d-Printe
 3. Run the following commands to reset the board and update the firmware using esptool:
 
 ```
-esptool.py --chip esp32--baud 460800 --before default_reset --after hard_reset write_flash -z --flash_mode dio --flash_size detect 3997696 ./spiffs.bin
+esptool.py --chip esp32 --baud 460800 --before default_reset --after hard_reset write_flash -z --flash_mode dio --flash_size detect 3997696 ./spiffs.bin
 ```
 then
 ```
-esptool.py --chip esp32--baud 460800 --before default_reset --after hard_reset write_flash -z --flash_mode dio --flash_freq 40m --flash_size detect 0x1000 ./bootloader_dio_40m.bin 0x8000 ./partitions.bin 0xe000 ./boot_app0.bin 0x10000 ./firmware.bin
+esptool.py --chip esp32 --baud 460800 --before default_reset --after hard_reset write_flash -z --flash_mode dio --flash_freq 40m --flash_size detect 0x1000 ./bootloader_dio_40m.bin 0x8000 ./partitions.bin 0xe000 ./boot_app0.bin 0x10000 ./firmware.bin
 ```
 
 If the script doesn't detect your board, try adding the correct port just after `esptool.py --chip esp32 `. If you are using Linux this could be similar to `--port "/dev/ttyUSB0"`, and if you are using Windows this could be similar to `--port "COM4"`
