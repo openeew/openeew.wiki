@@ -5,6 +5,7 @@ Sensor
 - [[OpenEEW Sensor]]
 - [[Build a Sensor]]
 - [[Buy a Sensor]]
+- [[3d Printed Enclosure]]
 - [[Installation]]
 
 Getting Involved
@@ -22,4 +23,3 @@ Start a Network
 Additional Resources 📖
 - [[FAQ]]
 - [[Install using PlatformIO]]
-- [[3d Printed Enclosure]]
