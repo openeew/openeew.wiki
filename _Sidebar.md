@@ -3,9 +3,9 @@ Getting Started  🏃
 
 Sensor
 - [[OpenEEW Sensor]]
-- [[Installation]]
 - [[Build a Sensor]]
 - [[Buy a Sensor]]
+- [[Installation]]
 
 Getting Involved
 - [[Getting Involved]]
