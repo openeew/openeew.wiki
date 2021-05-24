@@ -9,10 +9,10 @@ Please start by reading as much as you can about OpenEEW:
 
 ## What can I contribute?
 There are many ways to contribute to OpenEEW and many of them do not involve writing code or building hardware. Here's a few ideas to get started:
-- Start using OpenEEW! Get yourself a sensor, download software and send alerts. Does everything work as expected? If not, we're always looking for improvements. Let us know by opening an issue.
-- Add your sensor to the global OpenEEW network.
-- Help us make the docs better. File an issue if you find anything confusing or can be improved.
-- Take a look at features requested by others in the community and consider opening a pull request if you see something you want to work on.
+- Develop [hardware](https://github.com/openeew/openeew-sensor) and [firmware](https://github.com/openeew/openeew-firmware) for sensor
+- Develop [dashboard](https://github.com/openeew/openeew-dashboard)
+- Develop [mobile app](https://github.com/openeew/openeew-provisioner)
+- Develop [seismology scripts](https://github.com/openeew/openeew-seismology)
 
 If you think you need help planning your contribution, please join Slack and we will be happy to help.
 
