@@ -1,0 +1,1 @@
+So you want to create an EEW and protect your community ?
