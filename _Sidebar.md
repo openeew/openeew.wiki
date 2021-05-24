@@ -11,14 +11,9 @@ Sensor
 Getting Involved
 - [[Getting Involved]]
 - [[Dashboard]]
-- [[Sensor Firmware]]
-- [[Mobile App]]
-- [[Seismology Code]]
 
 Start a Network
 - [[How to get started]]
-
-
 
 Additional Resources 📖
 - [[FAQ]]
