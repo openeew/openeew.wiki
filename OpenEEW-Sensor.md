@@ -25,3 +25,6 @@ The board operates at 3.3V with a minimum current of 0.5A. The accelerometer is 
 The ethernet uses the LAN8720A transceiver. We have not included PoE in this variant to reduce complexity and cost.
 
 GPS can optionally be added via the UART header, and I2C devices can be added via the I2C header. However we have opted to use NTP as a default for timekeeping, and we use the OpenEEW app to record latitude and longitude when provisioning the device.
+
+## Enclosure
+You can 3d print your own enclosure with [these instructions](https://github.com/openeew/openeew/wiki/3d-Printed-Enclosure).
