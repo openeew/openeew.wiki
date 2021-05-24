@@ -2,7 +2,7 @@ Getting Started  🏃
 - [[Home]]
 
 Sensor
-- [[OpenEEW Sensor]]    -- [[Quick Start]]-
+- [[OpenEEW Sensor]]
 - [[Installation]]
 - [[Build a Sensor]]
 - [[Buy a Sensor]]
