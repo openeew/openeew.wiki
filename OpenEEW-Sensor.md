@@ -26,3 +26,6 @@ GPS can optionally be added via the UART header, and I2C devices can be added vi
 
 ## Enclosure
 You can 3d print your own enclosure with [these instructions](https://github.com/openeew/openeew/wiki/3d-Printed-Enclosure).
+
+## Installation
+It is crucial that each OpenEEW sensor is [correctly installed](https://github.com/openeew/openeew/wiki/Installation). This will reduce unwanted vibrations due to an unsuitable substrate or fixing method.
