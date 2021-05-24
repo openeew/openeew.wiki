@@ -1,8 +1,22 @@
 Getting Started  🏃
 - [[Home]]
-- [[Quick Start]]
+
+Sensor
+- [[OpenEEW Sensor]]    -- [[Quick Start]]-
 - [[Installation]]
+- [[Build a Sensor]]
+- [[Buy a Sensor]]
+
+Getting Involved
+- [[Getting Involved]]
 - [[Dashboard]]
+- [[Sensor Firmware]]
+- [[Mobile App]]
+- [[Seismology Code]]
+
+Start a Network
+- [[How to get started]]
+
 
 
 Additional Resources 📖
