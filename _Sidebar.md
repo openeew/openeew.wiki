@@ -1,15 +1,15 @@
-Getting Started  🏃
+Getting Started ⚡️
 - [[Home]]
 - [[Getting Involved]]
 
-Sensor
+Sensor 📡
 - [[OpenEEW Sensor]]
 - [[3d Printed Enclosure]]
 - [[Installation]]
 
-Start a Network
+Start a Network 🌎
 - [[Build a Network]]
 
-Additional Resources 📖
+Additional Resources 📋
 - [[FAQ]]
 - [[Install using PlatformIO]]
