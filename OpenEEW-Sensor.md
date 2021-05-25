@@ -2,6 +2,10 @@ The OpenEEW sensor has already shown itself to be [as good as seismometers](http
 
 This hardware design has been created to drastically reduce the cost of a seismometer through the usage of off-the-shelf parts. The key component is the ADXL355 MEMS accelerometer, which has far lower noise than other accelerometers on the market. This low noise allows it to detect earthquakes at further distances.
 
+## Get a sensor
+### Buy a sensor
+### Build a sensor
+
 ## Hardware
 The PCB features the following:
 - A high performance MEMS accelerometer
