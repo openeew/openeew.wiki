@@ -1,4 +1,4 @@
-OpenEEW is a community the includes developers, scientists, and makers. We are building a set of technologies that can be deployed by anyone around the world to protect communities from earthquakes.
+OpenEEW is a community that includes developers, scientists, and makers. We are building a set of technologies that can be deployed by anyone around the world to protect communities from earthquakes.
 
 ## How can I get involved?
 Please start by reading as much as you can about OpenEEW:
