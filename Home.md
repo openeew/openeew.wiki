@@ -1,4 +1,4 @@
-OpenEEW is an open network of affordable seismic stations that send data to a detection system for earthquake early-warnings (EEWs). 
+OpenEEW is A low cost, open source, IoT-based earthquake early warning system.
 
 ### Earthquake Early-Warnings
 Earthquake Early-Warning systems (EEWs) provide rapid detection of earthquakes and alerting of people and infrastructure at risk. The warnings can arrive seconds to minutes before strong shaking is felt, giving people sufficient time to protect themselves. 
@@ -6,7 +6,9 @@ Earthquake Early-Warning systems (EEWs) provide rapid detection of earthquakes a
 The alerts can also trigger automatic systems that stop elevators, prepare backup power, turn off gas pipes, and more. However only several EEWs exist in the world due to the very high cost of sensors, infrastructure, and technology development. 
 
 ### OpenEEW
-Traditional government-run EEWs have cost 10s millions of USD, but instead OpenEEW relies on modern and affordable off-the-shelf IoT and Cloud technologies. Since 2017 [Grillo has demonstrated](https://grillo.io/comparison-of-mexicos-earthquake-early-warning-systems/) that a cheaper IoT-based EEW can perform as well as an expensive traditional solution in Mexico.
+We are building technology to detect the earliest signs of an earthquake and issue alerts. The technology could provide people critical time to seek cover or exit buildings before shaking arrives.
+
+OpenEEW is a growing project. We need volunteers to install sensors, start networks in seismically vulnerable regions, and contribute to the next generation of OpenEEW technology.
 
 ![OpenEEW diagram](https://github.com/openeew/openeew/blob/master/images/openeew-diagram5.jpg)
 
