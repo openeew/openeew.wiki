@@ -8,7 +8,7 @@ Sensor
 - [[Installation]]
 
 Start a Network
-- [[How to get started]]
+- [[Build a Network]]
 
 Additional Resources 📖
 - [[FAQ]]
