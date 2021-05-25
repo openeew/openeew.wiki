@@ -30,7 +30,7 @@ You will be able to:
 - Manage your owned devices in the network
 
 ## Get Started
-If you have a sensor and are ready to connect to the OpenEEW network, start [here](https://github.com/openeew/openeew/wiki/Quick-Start).
+If you have a sensor and are ready to connect to the OpenEEW network, start [here](https://github.com/openeew/openeew/wiki/OpenEEW-Sensor).
 
 ## History
 
