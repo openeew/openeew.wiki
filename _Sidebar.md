@@ -1,14 +1,11 @@
 Getting Started  🏃
 - [[Home]]
+- [[Getting Involved]]
 
 Sensor
 - [[OpenEEW Sensor]]
 - [[3d Printed Enclosure]]
 - [[Installation]]
-
-Getting Involved
-- [[Getting Involved]]
-- [[Dashboard]]
 
 Start a Network
 - [[How to get started]]
