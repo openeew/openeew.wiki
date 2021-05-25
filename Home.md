@@ -1,11 +1,11 @@
 OpenEEW is A low cost, open source, IoT-based earthquake early warning system.
 
-### Earthquake Early-Warnings
+## Earthquake Early-Warnings
 Earthquake Early-Warning systems (EEWs) provide rapid detection of earthquakes and alerting of people and infrastructure at risk. The warnings can arrive seconds to minutes before strong shaking is felt, giving people sufficient time to protect themselves. 
 
 The alerts can also trigger automatic systems that stop elevators, prepare backup power, turn off gas pipes, and more. However only several EEWs exist in the world due to the very high cost of sensors, infrastructure, and technology development. 
 
-### OpenEEW
+## OpenEEW
 We are building technology to detect the earliest signs of an earthquake and issue alerts. The technology could provide people critical time to seek cover or exit buildings before shaking arrives.
 
 OpenEEW is a growing project. We need volunteers to install sensors, start networks in seismically vulnerable regions, and contribute to the next generation of OpenEEW technology.
@@ -19,7 +19,7 @@ OpenEEW brings together several technologies to achieve rapid and accurate alert
 - Seismology algorithms to rapidly detect and characterize an earthquake
 - Dashboard for monitoring devices and earthquake events
 
-#### OpenEEW dashboard
+### OpenEEW dashboard 
 You can access the public dashboard here:
 
 https://dashboard.openeew.com
@@ -29,8 +29,12 @@ You will be able to:
 - See earthquakes detected by the community
 - Manage your owned devices in the network
 
-## Get Started
+## Connect a Sensor
 If you have a sensor and are ready to connect to the OpenEEW network, start [here](https://github.com/openeew/openeew/wiki/OpenEEW-Sensor).
+
+## Contribute to OpenEEW
+We welcome everyone who wants to add or improve the technology. Please find out more [here](https://github.com/openeew/openeew/wiki/Getting-Involved).
+
 
 ## History
 
