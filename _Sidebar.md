@@ -3,8 +3,6 @@ Getting Started  🏃
 
 Sensor
 - [[OpenEEW Sensor]]
-- [[Build a Sensor]]
-- [[Buy a Sensor]]
 - [[3d Printed Enclosure]]
 - [[Installation]]
 
