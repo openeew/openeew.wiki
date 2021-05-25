@@ -1,4 +1,4 @@
-OpenEEW is A low cost, open source, IoT-based earthquake early warning system.
+OpenEEW is A low-cost, open source, IoT-based earthquake early warning system. This project is a Call for Code® with The Linux Foundation project initially created by Grillo.
 
 ## Earthquake Early-Warnings
 Earthquake Early-Warning systems (EEWs) provide rapid detection of earthquakes and alerting of people and infrastructure at risk. The warnings can arrive seconds to minutes before strong shaking is felt, giving people sufficient time to protect themselves. 
