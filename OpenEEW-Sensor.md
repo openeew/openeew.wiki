@@ -3,15 +3,13 @@ The OpenEEW sensor has already shown itself to be [as good as seismometers](http
 This hardware design has been created to drastically reduce the cost of a seismometer through the usage of off-the-shelf parts. The key component is the ADXL355 MEMS accelerometer, which has far lower noise than other accelerometers on the market. This low noise allows it to detect earthquakes at further distances.
 
 ## Get a sensor
-You can find the schematics, PCB, and BOM files in [here](/pcb). The board was generated using [Kicad](https://kicad-pcb.org/).
+
 ### Buy a sensor
 We have been able to produce OpenEEW sensor boards at a very low cost due to volume production in China.
 
 You may save time and money by buying your sensor board directly from [PCBWay](https://www.pcbway.com/project/gifts_detail/OpenEEW_Node.html) in China.
 ### Build a sensor
-We have been able to produce OpenEEW sensor boards at a very low cost due to volume production in China.
-
-You may save time and money by buying your sensor board directly from [PCBWay](https://www.pcbway.com/project/gifts_detail/OpenEEW_Node.html) in China.
+You can find the schematics, PCB, and BOM files in [here](/pcb). The board was generated using [Kicad](https://kicad-pcb.org/).
 
 ## Hardware
 The PCB features the following:
