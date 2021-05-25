@@ -10,7 +10,7 @@ We are building technology to detect the earliest signs of an earthquake and iss
 
 OpenEEW is a growing project. We need volunteers to install sensors, start networks in seismically vulnerable regions, and contribute to the next generation of OpenEEW technology.
 
-![OpenEEW diagram](https://github.com/openeew/openeew/blob/master/images/openeew-diagram5.jpg)
+![OpenEEW diagram](https://openeew.com/static/media/landscape-darktype.9434b601.jpg)
 
 OpenEEW brings together several technologies to achieve rapid and accurate alerts:
 - A low-cost seismometer featuring an ESP32 microcontroller, a high-performance ADXL355 accelerometer, and alarm LEDS/buzzer
