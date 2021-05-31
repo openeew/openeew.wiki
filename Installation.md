@@ -20,5 +20,21 @@ The sensor should be installed as shown, i.e. on a vertical wall with the USB an
     - **Wi-Fi** (if ethernet is not available). Requires proximity to router for good data transmission, and only uses 2.4Ghz Wi-Fi.
 3. Connect the USB cable for powering the device, and plug the cable into a phone charger adapter (minimum 1Amp).
 
+## Provision with mobile app
+Now you have a device that is
+- Connected to a wall power socket
+- Close to a Wi-Fi router, and optionally connected by ethernet
+- Flashing dark blue and waiting for a connection to a local network
+
+### Install the OpenEEW Mobile app:
+
+Android
+iOS (coming soon)
+Connect your phone to a local 2.4Ghz Wi-Fi network (cannot be 5Ghz), and open the OpenEEW mobile app.
+
+Follow the on screen instructions to register your account and device.
+
+Congratulations, you have connected your OpenEEW sensor to the global network!
+
 
 
