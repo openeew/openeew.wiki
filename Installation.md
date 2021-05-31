@@ -8,7 +8,9 @@ Unless you have a watertight enclosure, your sensor should be located indoors. Y
 
 Your building's primary structure should be rigid, ideally concrete or steel frame.
 
-### A typical installation
+### A typical orientation
+The sensor should be installed as shown, i.e. on a vertical wall with the USB and ethernet cables hanging from the bottom. This way the accelerometer is positioned correctly.
+
 <img src="https://github.com/openeew/openeew/blob/master/images/sensor-wall.jpg" width="400"/>
 
 ### Please follow these instructions:
