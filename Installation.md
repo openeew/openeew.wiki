@@ -28,13 +28,13 @@ Now you have a device that is
 
 ### Install the OpenEEW Mobile app:
 
-Android
-iOS (coming soon)
+- [Android](https://play.google.com/store/apps/details?id=com.openeew_provisioner&hl=en_NZ&gl=US)
+- iOS (coming soon)
 Connect your phone to a local 2.4Ghz Wi-Fi network (cannot be 5Ghz), and open the OpenEEW mobile app.
 
 Follow the on screen instructions to register your account and device.
 
-Congratulations, you have connected your OpenEEW sensor to the global network!
+Congratulations, you have connected your OpenEEW sensor!
 
 
 
