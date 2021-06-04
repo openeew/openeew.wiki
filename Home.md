@@ -45,10 +45,10 @@ We use Slack as our main communication channel. Here we discuss issues arising f
 
 We also use GitHub Projects to manage 'sprints' as we work towards specific goals. This includes for example our implementation of OpenEEW [for Puerto Rico](https://github.com/orgs/openeew/projects).
 
-Every 2 weeks we hold a video Townhall meeting to discuss Openeew issues and roadmap. You can add this event to your calender here:
+Every 2 weeks we hold a video townhall meeting to discuss OpenEEW issues and roadmap. You can add this event to your calender here:
 <a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=MGdsdWlnaWsxamVmZnFjMmo4cnFrNDVzZjFfMjAyMTA2MDJUMTkwMDAwWiBjXzNrdjI2N2txNW5tdTk0Z2ZhbXNuN2VqcHNrQGc&amp;tmsrc=c_3kv267kq5nmu94gfamsn7ejpsk%40group.calendar.google.com&amp;scp=ALL"><img border="0" src="https://www.google.com/calendar/images/ext/gc_button1_en.gif"></a>
 
-Alternatively you can simply join at the right time using this meeting link:
+Alternatively, you can simply join at the right time using this meeting link:
 https://meet.google.com/kxv-vzdo-oyc
 
 
