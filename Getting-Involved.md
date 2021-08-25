@@ -25,7 +25,7 @@ When opening a new issue, always make sure to fill out the issue template. This 
 - One issue, one bug: Please report a single bug per issue.
 - Provide reproduction steps: List all the steps necessary to reproduce the issue. The person reading your bug report should be able to follow these steps to reproduce your issue with minimal effort.
 
-### Reporting bugs#
+### Reporting bugs
 We use GitHub Issues for our public bugs. If you would like to report a problem, take a look around and see if someone already opened an issue about it. If you a are certain this is a new, unreported bug, you can submit a bug report.
 
 You can file issues as feature requests or enhancements. If you see anything you'd like to be implemented, create an issue with feature template.
